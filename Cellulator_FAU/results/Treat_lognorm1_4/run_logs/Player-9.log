@@ -1,0 +1,35 @@
+Mono path[0] = '/Users/jkayser/UnityProjects/Cellulator_Demo/Builds/CellulatorRL_default1_4_demo_mac_yellowblue.app/Contents/Resources/Data/Managed'
+Mono config path = '/Users/jkayser/UnityProjects/Cellulator_Demo/Builds/CellulatorRL_default1_4_demo_mac_yellowblue.app/Contents/MonoBleedingEdge/etc'
+Initialize engine version: 2020.3.20f1 (41c4e627c95f)
+[Subsystems] Discovering subsystems at path /Users/jkayser/UnityProjects/Cellulator_Demo/Builds/CellulatorRL_default1_4_demo_mac_yellowblue.app/Contents/Resources/Data/UnitySubsystems
+GfxDevice: creating device client; threaded=1
+2022-05-25 11:59:28.152 Cellulator[52940:841982] Color LCD preferred device: AMD Radeon Pro Vega 16 (high power)
+2022-05-25 11:59:28.152 Cellulator[52940:841982] Metal devices available: 2
+2022-05-25 11:59:28.152 Cellulator[52940:841982] 0: AMD Radeon Pro Vega 16 (high power)
+2022-05-25 11:59:28.152 Cellulator[52940:841982] 1: Intel(R) UHD Graphics 630 (low power)
+2022-05-25 11:59:28.153 Cellulator[52940:841982] Using device AMD Radeon Pro Vega 16 (high power)
+Initializing Metal device caps: AMD Radeon Pro Vega 16
+Begin MonoManager ReloadAssembly
+- Completed reload, in  0.105 seconds
+UnloadTime: 0.997856 ms
+Fallback handler could not load library /Users/jkayser/UnityProjects/Cellulator_Demo/Builds/CellulatorRL_default1_4_demo_mac_yellowblue.app/Contents/Frameworks/MonoEmbedRuntime/osx/libcoreclr.so
+Fallback handler could not load library /Users/jkayser/UnityProjects/Cellulator_Demo/Builds/CellulatorRL_default1_4_demo_mac_yellowblue.app/Contents/Frameworks/MonoEmbedRuntime/osx/libcoreclr.so.dylib
+Fallback handler could not load library /Users/jkayser/UnityProjects/Cellulator_Demo/Builds/CellulatorRL_default1_4_demo_mac_yellowblue.app/Contents/Frameworks/MonoEmbedRuntime/osx/libcoreclr.so
+Fallback handler could not load library /Users/jkayser/UnityProjects/Cellulator_Demo/Builds/CellulatorRL_default1_4_demo_mac_yellowblue.app/Contents/Frameworks/MonoEmbedRuntime/osx/libcoreclr.so.bundle
+Fallback handler could not load library /Users/jkayser/UnityProjects/Cellulator_Demo/Builds/CellulatorRL_default1_4_demo_mac_yellowblue.app/Contents/Frameworks/MonoEmbedRuntime/osx/libcoreclr.so
+Fallback handler could not load library /Users/jkayser/UnityProjects/Cellulator_Demo/Builds/CellulatorRL_default1_4_demo_mac_yellowblue.app/Contents/Frameworks/MonoEmbedRuntime/osx/libdl.so
+Fallback handler could not load library /Users/jkayser/UnityProjects/Cellulator_Demo/Builds/CellulatorRL_default1_4_demo_mac_yellowblue.app/Contents/Frameworks/MonoEmbedRuntime/osx/libdl.so.dylib
+Fallback handler could not load library /Users/jkayser/UnityProjects/Cellulator_Demo/Builds/CellulatorRL_default1_4_demo_mac_yellowblue.app/Contents/Frameworks/MonoEmbedRuntime/osx/libdl.so
+Fallback handler could not load library /Users/jkayser/UnityProjects/Cellulator_Demo/Builds/CellulatorRL_default1_4_demo_mac_yellowblue.app/Contents/Frameworks/MonoEmbedRuntime/osx/libdl.so.bundle
+Fallback handler could not load library /Users/jkayser/UnityProjects/Cellulator_Demo/Builds/CellulatorRL_default1_4_demo_mac_yellowblue.app/Contents/Frameworks/MonoEmbedRuntime/osx/libdl.so
+Fallback handler could not load library /Users/jkayser/UnityProjects/Cellulator_Demo/Builds/CellulatorRL_default1_4_demo_mac_yellowblue.app/Contents/Frameworks/MonoEmbedRuntime/osx/libcoreclr.so
+Fallback handler could not load library /Users/jkayser/UnityProjects/Cellulator_Demo/Builds/CellulatorRL_default1_4_demo_mac_yellowblue.app/Contents/Frameworks/MonoEmbedRuntime/osx/libcoreclr.so.dylib
+Fallback handler could not load library /Users/jkayser/UnityProjects/Cellulator_Demo/Builds/CellulatorRL_default1_4_demo_mac_yellowblue.app/Contents/Frameworks/MonoEmbedRuntime/osx/libcoreclr.so
+Fallback handler could not load library /Users/jkayser/UnityProjects/Cellulator_Demo/Builds/CellulatorRL_default1_4_demo_mac_yellowblue.app/Contents/Frameworks/MonoEmbedRuntime/osx/libcoreclr.so.bundle
+Fallback handler could not load library /Users/jkayser/UnityProjects/Cellulator_Demo/Builds/CellulatorRL_default1_4_demo_mac_yellowblue.app/Contents/Frameworks/MonoEmbedRuntime/osx/libcoreclr.so
+Fallback handler could not load library /Users/jkayser/UnityProjects/Cellulator_Demo/Builds/CellulatorRL_default1_4_demo_mac_yellowblue.app/Contents/Frameworks/MonoEmbedRuntime/osx/libdl.so
+Fallback handler could not load library /Users/jkayser/UnityProjects/Cellulator_Demo/Builds/CellulatorRL_default1_4_demo_mac_yellowblue.app/Contents/Frameworks/MonoEmbedRuntime/osx/libdl.so.dylib
+Fallback handler could not load library /Users/jkayser/UnityProjects/Cellulator_Demo/Builds/CellulatorRL_default1_4_demo_mac_yellowblue.app/Contents/Frameworks/MonoEmbedRuntime/osx/libdl.so
+Fallback handler could not load library /Users/jkayser/UnityProjects/Cellulator_Demo/Builds/CellulatorRL_default1_4_demo_mac_yellowblue.app/Contents/Frameworks/MonoEmbedRuntime/osx/libdl.so.bundle
+Fallback handler could not load library /Users/jkayser/UnityProjects/Cellulator_Demo/Builds/CellulatorRL_default1_4_demo_mac_yellowblue.app/Contents/Frameworks/MonoEmbedRuntime/osx/libdl.so
+Metal RecreateSurface[0x109cb1f60]: surface size 84x84

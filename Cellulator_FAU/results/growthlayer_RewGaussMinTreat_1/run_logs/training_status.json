@@ -1,0 +1,29 @@
+{
+    "Treatment": {
+        "checkpoints": [
+            {
+                "steps": 121620,
+                "file_path": "results/growthlayer_RewGaussMinTreat_1/Treatment/Treatment-121620.onnx",
+                "reward": 298.20453628888936,
+                "creation_time": 1655423529.404741,
+                "auxillary_file_paths": [
+                    "results/growthlayer_RewGaussMinTreat_1/Treatment/Treatment-121620.pt"
+                ]
+            }
+        ],
+        "final_checkpoint": {
+            "steps": 121620,
+            "file_path": "results/growthlayer_RewGaussMinTreat_1/Treatment.onnx",
+            "reward": 298.20453628888936,
+            "creation_time": 1655423529.404741,
+            "auxillary_file_paths": [
+                "results/growthlayer_RewGaussMinTreat_1/Treatment/Treatment-121620.pt"
+            ]
+        }
+    },
+    "metadata": {
+        "stats_format_version": "0.3.0",
+        "mlagents_version": "0.27.0",
+        "torch_version": "1.8.1"
+    }
+}

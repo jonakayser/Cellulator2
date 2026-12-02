@@ -1,0 +1,47 @@
+{
+    "name": "root",
+    "metadata": {
+        "timer_format_version": "0.1.0",
+        "start_time_seconds": "1653479018",
+        "python_version": "3.7.11 (default, Jul 27 2021, 07:03:16) \n[Clang 10.0.0 ]",
+        "command_line_arguments": "/Users/jkayser/anaconda3/envs/mlagents-env/bin/mlagents-learn config/Treatment_NoGail.yaml --env=Builds/CellulatorRL_default1_4_demo_mac_yellowblue --num-envs=10 --run-id=Treat_lognorm1_4 --resume",
+        "mlagents_version": "0.27.0",
+        "mlagents_envs_version": "0.27.0",
+        "communication_protocol_version": "1.5.0",
+        "pytorch_version": "1.8.1",
+        "numpy_version": "1.21.4",
+        "end_time_seconds": "1653479018"
+    },
+    "total": 0.065218683,
+    "count": 1,
+    "self": 0.015601297999999986,
+    "children": {
+        "run_training.setup": {
+            "total": 0.047811994999999996,
+            "count": 1,
+            "self": 0.047811994999999996
+        },
+        "TrainerController.start_learning": {
+            "total": 0.0018053900000000178,
+            "count": 1,
+            "self": 0.0004963349999999034,
+            "children": {
+                "TrainerController._reset_env": {
+                    "total": 0.00129333900000006,
+                    "count": 1,
+                    "self": 0.00129333900000006
+                },
+                "trainer_threads": {
+                    "total": 1.4530000000956278e-06,
+                    "count": 1,
+                    "self": 1.4530000000956278e-06
+                },
+                "TrainerController._save_models": {
+                    "total": 1.4262999999958836e-05,
+                    "count": 1,
+                    "self": 1.4262999999958836e-05
+                }
+            }
+        }
+    }
+}

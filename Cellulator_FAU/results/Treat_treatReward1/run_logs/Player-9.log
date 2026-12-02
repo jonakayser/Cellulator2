@@ -1,0 +1,58 @@
+Mono path[0] = '/Users/jkayser/UnityProjects/Cellulator_Demo/Builds/CellulatorRL_treatReward.app/Contents/Resources/Data/Managed'
+Mono config path = '/Users/jkayser/UnityProjects/Cellulator_Demo/Builds/CellulatorRL_treatReward.app/Contents/MonoBleedingEdge/etc'
+Initialize engine version: 2020.3.20f1 (41c4e627c95f)
+[Subsystems] Discovering subsystems at path /Users/jkayser/UnityProjects/Cellulator_Demo/Builds/CellulatorRL_treatReward.app/Contents/Resources/Data/UnitySubsystems
+GfxDevice: creating device client; threaded=1
+2022-05-19 17:54:54.656 Cellulator[85943:12549027] Color LCD preferred device: Intel(R) UHD Graphics 630 (low power)
+2022-05-19 17:54:54.656 Cellulator[85943:12549027] Metal devices available: 2
+2022-05-19 17:54:54.656 Cellulator[85943:12549027] 0: AMD Radeon Pro Vega 16 (high power)
+2022-05-19 17:54:54.656 Cellulator[85943:12549027] 1: Intel(R) UHD Graphics 630 (low power)
+2022-05-19 17:54:54.656 Cellulator[85943:12549027] Using device AMD Radeon Pro Vega 16 (high power)
+Initializing Metal device caps: AMD Radeon Pro Vega 16
+Begin MonoManager ReloadAssembly
+- Completed reload, in  0.118 seconds
+UnloadTime: 1.631455 ms
+Fallback handler could not load library /Users/jkayser/UnityProjects/Cellulator_Demo/Builds/CellulatorRL_treatReward.app/Contents/Frameworks/MonoEmbedRuntime/osx/libcoreclr.so
+Fallback handler could not load library /Users/jkayser/UnityProjects/Cellulator_Demo/Builds/CellulatorRL_treatReward.app/Contents/Frameworks/MonoEmbedRuntime/osx/libcoreclr.so.dylib
+Fallback handler could not load library /Users/jkayser/UnityProjects/Cellulator_Demo/Builds/CellulatorRL_treatReward.app/Contents/Frameworks/MonoEmbedRuntime/osx/libcoreclr.so
+Fallback handler could not load library /Users/jkayser/UnityProjects/Cellulator_Demo/Builds/CellulatorRL_treatReward.app/Contents/Frameworks/MonoEmbedRuntime/osx/libcoreclr.so.bundle
+Fallback handler could not load library /Users/jkayser/UnityProjects/Cellulator_Demo/Builds/CellulatorRL_treatReward.app/Contents/Frameworks/MonoEmbedRuntime/osx/libcoreclr.so
+Fallback handler could not load library /Users/jkayser/UnityProjects/Cellulator_Demo/Builds/CellulatorRL_treatReward.app/Contents/Frameworks/MonoEmbedRuntime/osx/libdl.so
+Fallback handler could not load library /Users/jkayser/UnityProjects/Cellulator_Demo/Builds/CellulatorRL_treatReward.app/Contents/Frameworks/MonoEmbedRuntime/osx/libdl.so.dylib
+Fallback handler could not load library /Users/jkayser/UnityProjects/Cellulator_Demo/Builds/CellulatorRL_treatReward.app/Contents/Frameworks/MonoEmbedRuntime/osx/libdl.so
+Fallback handler could not load library /Users/jkayser/UnityProjects/Cellulator_Demo/Builds/CellulatorRL_treatReward.app/Contents/Frameworks/MonoEmbedRuntime/osx/libdl.so.bundle
+Fallback handler could not load library /Users/jkayser/UnityProjects/Cellulator_Demo/Builds/CellulatorRL_treatReward.app/Contents/Frameworks/MonoEmbedRuntime/osx/libdl.so
+Fallback handler could not load library /Users/jkayser/UnityProjects/Cellulator_Demo/Builds/CellulatorRL_treatReward.app/Contents/Frameworks/MonoEmbedRuntime/osx/libcoreclr.so
+Fallback handler could not load library /Users/jkayser/UnityProjects/Cellulator_Demo/Builds/CellulatorRL_treatReward.app/Contents/Frameworks/MonoEmbedRuntime/osx/libcoreclr.so.dylib
+Fallback handler could not load library /Users/jkayser/UnityProjects/Cellulator_Demo/Builds/CellulatorRL_treatReward.app/Contents/Frameworks/MonoEmbedRuntime/osx/libcoreclr.so
+Fallback handler could not load library /Users/jkayser/UnityProjects/Cellulator_Demo/Builds/CellulatorRL_treatReward.app/Contents/Frameworks/MonoEmbedRuntime/osx/libcoreclr.so.bundle
+Fallback handler could not load library /Users/jkayser/UnityProjects/Cellulator_Demo/Builds/CellulatorRL_treatReward.app/Contents/Frameworks/MonoEmbedRuntime/osx/libcoreclr.so
+Fallback handler could not load library /Users/jkayser/UnityProjects/Cellulator_Demo/Builds/CellulatorRL_treatReward.app/Contents/Frameworks/MonoEmbedRuntime/osx/libdl.so
+Fallback handler could not load library /Users/jkayser/UnityProjects/Cellulator_Demo/Builds/CellulatorRL_treatReward.app/Contents/Frameworks/MonoEmbedRuntime/osx/libdl.so.dylib
+Fallback handler could not load library /Users/jkayser/UnityProjects/Cellulator_Demo/Builds/CellulatorRL_treatReward.app/Contents/Frameworks/MonoEmbedRuntime/osx/libdl.so
+Fallback handler could not load library /Users/jkayser/UnityProjects/Cellulator_Demo/Builds/CellulatorRL_treatReward.app/Contents/Frameworks/MonoEmbedRuntime/osx/libdl.so.bundle
+Fallback handler could not load library /Users/jkayser/UnityProjects/Cellulator_Demo/Builds/CellulatorRL_treatReward.app/Contents/Frameworks/MonoEmbedRuntime/osx/libdl.so
+Setting up 8 worker threads for Enlighten.
+  Thread -> id: 700007e81000 -> priority: 1 
+  Thread -> id: 7000080b0000 -> priority: 1 
+  Thread -> id: 700009b6c000 -> priority: 1 
+  Thread -> id: 700009ae9000 -> priority: 1 
+  Thread -> id: 700009c72000 -> priority: 1 
+  Thread -> id: 700009bef000 -> priority: 1 
+  Thread -> id: 700009cf5000 -> priority: 1 
+  Thread -> id: 700009a66000 -> priority: 1 
+Fallback handler could not load library /Users/jkayser/UnityProjects/Cellulator_Demo/Builds/CellulatorRL_treatReward.app/Contents/Frameworks/MonoEmbedRuntime/osx/libadvapi32.dll
+Fallback handler could not load library /Users/jkayser/UnityProjects/Cellulator_Demo/Builds/CellulatorRL_treatReward.app/Contents/Frameworks/MonoEmbedRuntime/osx/libadvapi32.dll.dylib
+Fallback handler could not load library /Users/jkayser/UnityProjects/Cellulator_Demo/Builds/CellulatorRL_treatReward.app/Contents/Frameworks/MonoEmbedRuntime/osx/libadvapi32.dll.so
+Fallback handler could not load library /Users/jkayser/UnityProjects/Cellulator_Demo/Builds/CellulatorRL_treatReward.app/Contents/Frameworks/MonoEmbedRuntime/osx/libadvapi32.dll.bundle
+Fallback handler could not load library /Users/jkayser/UnityProjects/Cellulator_Demo/Builds/CellulatorRL_treatReward.app/Contents/Frameworks/MonoEmbedRuntime/osx/advapi32.dll
+Fallback handler could not load library /Users/jkayser/UnityProjects/Cellulator_Demo/Builds/CellulatorRL_treatReward.app/Contents/Frameworks/MonoEmbedRuntime/osx/libadvapi32
+Fallback handler could not load library /Users/jkayser/UnityProjects/Cellulator_Demo/Builds/CellulatorRL_treatReward.app/Contents/Frameworks/MonoEmbedRuntime/osx/libadvapi32.dylib
+Fallback handler could not load library /Users/jkayser/UnityProjects/Cellulator_Demo/Builds/CellulatorRL_treatReward.app/Contents/Frameworks/MonoEmbedRuntime/osx/libadvapi32.so
+Fallback handler could not load library /Users/jkayser/UnityProjects/Cellulator_Demo/Builds/CellulatorRL_treatReward.app/Contents/Frameworks/MonoEmbedRuntime/osx/libadvapi32.bundle
+Fallback handler could not load library /Users/jkayser/UnityProjects/Cellulator_Demo/Builds/CellulatorRL_treatReward.app/Contents/Frameworks/MonoEmbedRuntime/osx/advapi32
+Fallback handler could not load library /Users/jkayser/UnityProjects/Cellulator_Demo/Builds/CellulatorRL_treatReward.app/Contents/Frameworks/MonoEmbedRuntime/osx/libadvapi32.dll
+Fallback handler could not load library /Users/jkayser/UnityProjects/Cellulator_Demo/Builds/CellulatorRL_treatReward.app/Contents/Frameworks/MonoEmbedRuntime/osx/libadvapi32.dll.dylib
+Fallback handler could not load library /Users/jkayser/UnityProjects/Cellulator_Demo/Builds/CellulatorRL_treatReward.app/Contents/Frameworks/MonoEmbedRuntime/osx/libadvapi32.dll.so
+Fallback handler could not load library /Users/jkayser/UnityProjects/Cellulator_Demo/Builds/CellulatorRL_treatReward.app/Contents/Frameworks/MonoEmbedRuntime/osx/libadvapi32.dll.bundle
+Fallback handler could not load library /Users/jkayser/UnityProjects/Cellulator_Demo/Builds/CellulatorRL_treatReward.app/Contents/Frameworks/MonoEmbedRuntime/osx/libadvapi32.dll

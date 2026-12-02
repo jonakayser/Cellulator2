@@ -1,0 +1,58 @@
+Mono path[0] = '/Users/jkayser/UnityProjects/Cellulator_Demo/Builds/CellulatorRL_Demo_growthlayer_rewgaussmintreat_RL.app/Contents/Resources/Data/Managed'
+Mono config path = '/Users/jkayser/UnityProjects/Cellulator_Demo/Builds/CellulatorRL_Demo_growthlayer_rewgaussmintreat_RL.app/Contents/MonoBleedingEdge/etc'
+Initialize engine version: 2020.3.20f1 (41c4e627c95f)
+[Subsystems] Discovering subsystems at path /Users/jkayser/UnityProjects/Cellulator_Demo/Builds/CellulatorRL_Demo_growthlayer_rewgaussmintreat_RL.app/Contents/Resources/Data/UnitySubsystems
+GfxDevice: creating device client; threaded=1
+2022-06-17 01:55:08.378 Cellulator[39645:9274517] Color LCD preferred device: Intel(R) UHD Graphics 630 (low power)
+2022-06-17 01:55:08.378 Cellulator[39645:9274517] Metal devices available: 2
+2022-06-17 01:55:08.378 Cellulator[39645:9274517] 0: AMD Radeon Pro Vega 16 (high power)
+2022-06-17 01:55:08.378 Cellulator[39645:9274517] 1: Intel(R) UHD Graphics 630 (low power)
+2022-06-17 01:55:08.378 Cellulator[39645:9274517] Using device AMD Radeon Pro Vega 16 (high power)
+Initializing Metal device caps: AMD Radeon Pro Vega 16
+Begin MonoManager ReloadAssembly
+- Completed reload, in  0.108 seconds
+UnloadTime: 0.913050 ms
+Fallback handler could not load library /Users/jkayser/UnityProjects/Cellulator_Demo/Builds/CellulatorRL_Demo_growthlayer_rewgaussmintreat_RL.app/Contents/Frameworks/MonoEmbedRuntime/osx/libcoreclr.so
+Fallback handler could not load library /Users/jkayser/UnityProjects/Cellulator_Demo/Builds/CellulatorRL_Demo_growthlayer_rewgaussmintreat_RL.app/Contents/Frameworks/MonoEmbedRuntime/osx/libcoreclr.so.dylib
+Fallback handler could not load library /Users/jkayser/UnityProjects/Cellulator_Demo/Builds/CellulatorRL_Demo_growthlayer_rewgaussmintreat_RL.app/Contents/Frameworks/MonoEmbedRuntime/osx/libcoreclr.so
+Fallback handler could not load library /Users/jkayser/UnityProjects/Cellulator_Demo/Builds/CellulatorRL_Demo_growthlayer_rewgaussmintreat_RL.app/Contents/Frameworks/MonoEmbedRuntime/osx/libcoreclr.so.bundle
+Fallback handler could not load library /Users/jkayser/UnityProjects/Cellulator_Demo/Builds/CellulatorRL_Demo_growthlayer_rewgaussmintreat_RL.app/Contents/Frameworks/MonoEmbedRuntime/osx/libcoreclr.so
+Fallback handler could not load library /Users/jkayser/UnityProjects/Cellulator_Demo/Builds/CellulatorRL_Demo_growthlayer_rewgaussmintreat_RL.app/Contents/Frameworks/MonoEmbedRuntime/osx/libdl.so
+Fallback handler could not load library /Users/jkayser/UnityProjects/Cellulator_Demo/Builds/CellulatorRL_Demo_growthlayer_rewgaussmintreat_RL.app/Contents/Frameworks/MonoEmbedRuntime/osx/libdl.so.dylib
+Fallback handler could not load library /Users/jkayser/UnityProjects/Cellulator_Demo/Builds/CellulatorRL_Demo_growthlayer_rewgaussmintreat_RL.app/Contents/Frameworks/MonoEmbedRuntime/osx/libdl.so
+Fallback handler could not load library /Users/jkayser/UnityProjects/Cellulator_Demo/Builds/CellulatorRL_Demo_growthlayer_rewgaussmintreat_RL.app/Contents/Frameworks/MonoEmbedRuntime/osx/libdl.so.bundle
+Fallback handler could not load library /Users/jkayser/UnityProjects/Cellulator_Demo/Builds/CellulatorRL_Demo_growthlayer_rewgaussmintreat_RL.app/Contents/Frameworks/MonoEmbedRuntime/osx/libdl.so
+Fallback handler could not load library /Users/jkayser/UnityProjects/Cellulator_Demo/Builds/CellulatorRL_Demo_growthlayer_rewgaussmintreat_RL.app/Contents/Frameworks/MonoEmbedRuntime/osx/libcoreclr.so
+Fallback handler could not load library /Users/jkayser/UnityProjects/Cellulator_Demo/Builds/CellulatorRL_Demo_growthlayer_rewgaussmintreat_RL.app/Contents/Frameworks/MonoEmbedRuntime/osx/libcoreclr.so.dylib
+Fallback handler could not load library /Users/jkayser/UnityProjects/Cellulator_Demo/Builds/CellulatorRL_Demo_growthlayer_rewgaussmintreat_RL.app/Contents/Frameworks/MonoEmbedRuntime/osx/libcoreclr.so
+Fallback handler could not load library /Users/jkayser/UnityProjects/Cellulator_Demo/Builds/CellulatorRL_Demo_growthlayer_rewgaussmintreat_RL.app/Contents/Frameworks/MonoEmbedRuntime/osx/libcoreclr.so.bundle
+Fallback handler could not load library /Users/jkayser/UnityProjects/Cellulator_Demo/Builds/CellulatorRL_Demo_growthlayer_rewgaussmintreat_RL.app/Contents/Frameworks/MonoEmbedRuntime/osx/libcoreclr.so
+Fallback handler could not load library /Users/jkayser/UnityProjects/Cellulator_Demo/Builds/CellulatorRL_Demo_growthlayer_rewgaussmintreat_RL.app/Contents/Frameworks/MonoEmbedRuntime/osx/libdl.so
+Fallback handler could not load library /Users/jkayser/UnityProjects/Cellulator_Demo/Builds/CellulatorRL_Demo_growthlayer_rewgaussmintreat_RL.app/Contents/Frameworks/MonoEmbedRuntime/osx/libdl.so.dylib
+Fallback handler could not load library /Users/jkayser/UnityProjects/Cellulator_Demo/Builds/CellulatorRL_Demo_growthlayer_rewgaussmintreat_RL.app/Contents/Frameworks/MonoEmbedRuntime/osx/libdl.so
+Fallback handler could not load library /Users/jkayser/UnityProjects/Cellulator_Demo/Builds/CellulatorRL_Demo_growthlayer_rewgaussmintreat_RL.app/Contents/Frameworks/MonoEmbedRuntime/osx/libdl.so.bundle
+Fallback handler could not load library /Users/jkayser/UnityProjects/Cellulator_Demo/Builds/CellulatorRL_Demo_growthlayer_rewgaussmintreat_RL.app/Contents/Frameworks/MonoEmbedRuntime/osx/libdl.so
+Setting up 8 worker threads for Enlighten.
+  Thread -> id: 70000bc65000 -> priority: 1 
+  Thread -> id: 70000bd6b000 -> priority: 1 
+  Thread -> id: 70000bffa000 -> priority: 1 
+  Thread -> id: 70000bef4000 -> priority: 1 
+  Thread -> id: 70000bce8000 -> priority: 1 
+  Thread -> id: 70000be71000 -> priority: 1 
+  Thread -> id: 70000bdee000 -> priority: 1 
+  Thread -> id: 70000bf77000 -> priority: 1 
+Fallback handler could not load library /Users/jkayser/UnityProjects/Cellulator_Demo/Builds/CellulatorRL_Demo_growthlayer_rewgaussmintreat_RL.app/Contents/Frameworks/MonoEmbedRuntime/osx/libadvapi32.dll
+Fallback handler could not load library /Users/jkayser/UnityProjects/Cellulator_Demo/Builds/CellulatorRL_Demo_growthlayer_rewgaussmintreat_RL.app/Contents/Frameworks/MonoEmbedRuntime/osx/libadvapi32.dll.dylib
+Fallback handler could not load library /Users/jkayser/UnityProjects/Cellulator_Demo/Builds/CellulatorRL_Demo_growthlayer_rewgaussmintreat_RL.app/Contents/Frameworks/MonoEmbedRuntime/osx/libadvapi32.dll.so
+Fallback handler could not load library /Users/jkayser/UnityProjects/Cellulator_Demo/Builds/CellulatorRL_Demo_growthlayer_rewgaussmintreat_RL.app/Contents/Frameworks/MonoEmbedRuntime/osx/libadvapi32.dll.bundle
+Fallback handler could not load library /Users/jkayser/UnityProjects/Cellulator_Demo/Builds/CellulatorRL_Demo_growthlayer_rewgaussmintreat_RL.app/Contents/Frameworks/MonoEmbedRuntime/osx/advapi32.dll
+Fallback handler could not load library /Users/jkayser/UnityProjects/Cellulator_Demo/Builds/CellulatorRL_Demo_growthlayer_rewgaussmintreat_RL.app/Contents/Frameworks/MonoEmbedRuntime/osx/libadvapi32
+Fallback handler could not load library /Users/jkayser/UnityProjects/Cellulator_Demo/Builds/CellulatorRL_Demo_growthlayer_rewgaussmintreat_RL.app/Contents/Frameworks/MonoEmbedRuntime/osx/libadvapi32.dylib
+Fallback handler could not load library /Users/jkayser/UnityProjects/Cellulator_Demo/Builds/CellulatorRL_Demo_growthlayer_rewgaussmintreat_RL.app/Contents/Frameworks/MonoEmbedRuntime/osx/libadvapi32.so
+Fallback handler could not load library /Users/jkayser/UnityProjects/Cellulator_Demo/Builds/CellulatorRL_Demo_growthlayer_rewgaussmintreat_RL.app/Contents/Frameworks/MonoEmbedRuntime/osx/libadvapi32.bundle
+Fallback handler could not load library /Users/jkayser/UnityProjects/Cellulator_Demo/Builds/CellulatorRL_Demo_growthlayer_rewgaussmintreat_RL.app/Contents/Frameworks/MonoEmbedRuntime/osx/advapi32
+Fallback handler could not load library /Users/jkayser/UnityProjects/Cellulator_Demo/Builds/CellulatorRL_Demo_growthlayer_rewgaussmintreat_RL.app/Contents/Frameworks/MonoEmbedRuntime/osx/libadvapi32.dll
+Fallback handler could not load library /Users/jkayser/UnityProjects/Cellulator_Demo/Builds/CellulatorRL_Demo_growthlayer_rewgaussmintreat_RL.app/Contents/Frameworks/MonoEmbedRuntime/osx/libadvapi32.dll.dylib
+Fallback handler could not load library /Users/jkayser/UnityProjects/Cellulator_Demo/Builds/CellulatorRL_Demo_growthlayer_rewgaussmintreat_RL.app/Contents/Frameworks/MonoEmbedRuntime/osx/libadvapi32.dll.so
+Fallback handler could not load library /Users/jkayser/UnityProjects/Cellulator_Demo/Builds/CellulatorRL_Demo_growthlayer_rewgaussmintreat_RL.app/Contents/Frameworks/MonoEmbedRuntime/osx/libadvapi32.dll.bundle
+Fallback handler could not load library /Users/jkayser/UnityProjects/Cellulator_Demo/Builds/CellulatorRL_Demo_growthlayer_rewgaussmintreat_RL.app/Contents/Frameworks/MonoEmbedRuntime/osx/libadvapi32.dll

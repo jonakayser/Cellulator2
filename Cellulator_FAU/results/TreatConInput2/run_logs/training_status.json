@@ -1,0 +1,29 @@
+{
+    "Treatment": {
+        "checkpoints": [
+            {
+                "steps": 30,
+                "file_path": "results/TreatConInput2/Treatment/Treatment-30.onnx",
+                "reward": null,
+                "creation_time": 1652821095.198344,
+                "auxillary_file_paths": [
+                    "results/TreatConInput2/Treatment/Treatment-30.pt"
+                ]
+            }
+        ],
+        "final_checkpoint": {
+            "steps": 30,
+            "file_path": "results/TreatConInput2/Treatment.onnx",
+            "reward": null,
+            "creation_time": 1652821095.198344,
+            "auxillary_file_paths": [
+                "results/TreatConInput2/Treatment/Treatment-30.pt"
+            ]
+        }
+    },
+    "metadata": {
+        "stats_format_version": "0.3.0",
+        "mlagents_version": "0.27.0",
+        "torch_version": "1.8.1"
+    }
+}

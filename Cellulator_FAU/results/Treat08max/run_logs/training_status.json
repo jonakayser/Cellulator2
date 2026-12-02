@@ -1,0 +1,65 @@
+{
+    "Treatment": {
+        "checkpoints": [
+            {
+                "steps": 5499997,
+                "file_path": "results/Treat08max/Treatment/Treatment-5499997.onnx",
+                "reward": -122.7110918618273,
+                "creation_time": 1652927913.658127,
+                "auxillary_file_paths": [
+                    "results/Treat08max/Treatment/Treatment-5499997.pt"
+                ]
+            },
+            {
+                "steps": 5999999,
+                "file_path": "results/Treat08max/Treatment/Treatment-5999999.onnx",
+                "reward": -117.3718108177806,
+                "creation_time": 1652929412.783057,
+                "auxillary_file_paths": [
+                    "results/Treat08max/Treatment/Treatment-5999999.pt"
+                ]
+            },
+            {
+                "steps": 6499999,
+                "file_path": "results/Treat08max/Treatment/Treatment-6499999.onnx",
+                "reward": -119.54152313992381,
+                "creation_time": 1652930937.712533,
+                "auxillary_file_paths": [
+                    "results/Treat08max/Treatment/Treatment-6499999.pt"
+                ]
+            },
+            {
+                "steps": 6999998,
+                "file_path": "results/Treat08max/Treatment/Treatment-6999998.onnx",
+                "reward": null,
+                "creation_time": 1652932493.0755332,
+                "auxillary_file_paths": [
+                    "results/Treat08max/Treatment/Treatment-6999998.pt"
+                ]
+            },
+            {
+                "steps": 7083387,
+                "file_path": "results/Treat08max/Treatment/Treatment-7083387.onnx",
+                "reward": -118.12234485673252,
+                "creation_time": 1652932753.218575,
+                "auxillary_file_paths": [
+                    "results/Treat08max/Treatment/Treatment-7083387.pt"
+                ]
+            }
+        ],
+        "final_checkpoint": {
+            "steps": 7083387,
+            "file_path": "results/Treat08max/Treatment.onnx",
+            "reward": -118.12234485673252,
+            "creation_time": 1652932753.218575,
+            "auxillary_file_paths": [
+                "results/Treat08max/Treatment/Treatment-7083387.pt"
+            ]
+        }
+    },
+    "metadata": {
+        "stats_format_version": "0.3.0",
+        "mlagents_version": "0.27.0",
+        "torch_version": "1.8.1"
+    }
+}

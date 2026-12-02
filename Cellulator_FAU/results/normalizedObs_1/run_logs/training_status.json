@@ -1,0 +1,38 @@
+{
+    "Treatment": {
+        "checkpoints": [
+            {
+                "steps": 499963,
+                "file_path": "results/normalizedObs_1/Treatment/Treatment-499963.onnx",
+                "reward": 0.4299999922513962,
+                "creation_time": 1656114280.3276439,
+                "auxillary_file_paths": [
+                    "results/normalizedObs_1/Treatment/Treatment-499963.pt"
+                ]
+            },
+            {
+                "steps": 801496,
+                "file_path": "results/normalizedObs_1/Treatment/Treatment-801496.onnx",
+                "reward": 0.4399999976158142,
+                "creation_time": 1656115756.152371,
+                "auxillary_file_paths": [
+                    "results/normalizedObs_1/Treatment/Treatment-801496.pt"
+                ]
+            }
+        ],
+        "final_checkpoint": {
+            "steps": 801496,
+            "file_path": "results/normalizedObs_1/Treatment.onnx",
+            "reward": 0.4399999976158142,
+            "creation_time": 1656115756.152371,
+            "auxillary_file_paths": [
+                "results/normalizedObs_1/Treatment/Treatment-801496.pt"
+            ]
+        }
+    },
+    "metadata": {
+        "stats_format_version": "0.3.0",
+        "mlagents_version": "0.27.0",
+        "torch_version": "1.8.1"
+    }
+}

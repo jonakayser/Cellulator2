@@ -1,0 +1,42 @@
+{
+    "name": "root",
+    "metadata": {
+        "timer_format_version": "0.1.0",
+        "start_time_seconds": "1654398252",
+        "python_version": "3.7.11 (default, Jul 27 2021, 07:03:16) \n[Clang 10.0.0 ]",
+        "command_line_arguments": "/Users/jkayser/anaconda3/envs/mlagents-env/bin/mlagents-learn config/Treatment_growthlayer.yaml --run-id=growthlayer_logRew_6",
+        "mlagents_version": "0.27.0",
+        "mlagents_envs_version": "0.27.0",
+        "communication_protocol_version": "1.5.0",
+        "pytorch_version": "1.8.1",
+        "numpy_version": "1.21.4",
+        "end_time_seconds": "1654398252"
+    },
+    "total": 0.027747514000000084,
+    "count": 1,
+    "self": 0.008550307000000035,
+    "children": {
+        "run_training.setup": {
+            "total": 0.013525671000000017,
+            "count": 1,
+            "self": 0.013525671000000017
+        },
+        "TrainerController.start_learning": {
+            "total": 0.0056715360000000326,
+            "count": 1,
+            "self": 8.065800000001122e-05,
+            "children": {
+                "TrainerController._reset_env": {
+                    "total": 0.005565149000000047,
+                    "count": 1,
+                    "self": 0.005565149000000047
+                },
+                "TrainerController._save_models": {
+                    "total": 2.5728999999974356e-05,
+                    "count": 1,
+                    "self": 2.5728999999974356e-05
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,29 @@
+{
+    "Treatment": {
+        "checkpoints": [
+            {
+                "steps": 191452,
+                "file_path": "results/growthlayer_finalGens_1/Treatment/Treatment-191452.onnx",
+                "reward": 0.16666666666666666,
+                "creation_time": 1655426038.347894,
+                "auxillary_file_paths": [
+                    "results/growthlayer_finalGens_1/Treatment/Treatment-191452.pt"
+                ]
+            }
+        ],
+        "final_checkpoint": {
+            "steps": 191452,
+            "file_path": "results/growthlayer_finalGens_1/Treatment.onnx",
+            "reward": 0.16666666666666666,
+            "creation_time": 1655426038.347894,
+            "auxillary_file_paths": [
+                "results/growthlayer_finalGens_1/Treatment/Treatment-191452.pt"
+            ]
+        }
+    },
+    "metadata": {
+        "stats_format_version": "0.3.0",
+        "mlagents_version": "0.27.0",
+        "torch_version": "1.8.1"
+    }
+}

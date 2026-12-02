@@ -1,0 +1,65 @@
+{
+    "Treatment": {
+        "checkpoints": [
+            {
+                "steps": 2499998,
+                "file_path": "results/TreatConInput3/Treatment/Treatment-2499998.onnx",
+                "reward": 792.2716720514,
+                "creation_time": 1652890615.79843,
+                "auxillary_file_paths": [
+                    "results/TreatConInput3/Treatment/Treatment-2499998.pt"
+                ]
+            },
+            {
+                "steps": 2999997,
+                "file_path": "results/TreatConInput3/Treatment/Treatment-2999997.onnx",
+                "reward": null,
+                "creation_time": 1652892115.196206,
+                "auxillary_file_paths": [
+                    "results/TreatConInput3/Treatment/Treatment-2999997.pt"
+                ]
+            },
+            {
+                "steps": 3499998,
+                "file_path": "results/TreatConInput3/Treatment/Treatment-3499998.onnx",
+                "reward": 768.436670050025,
+                "creation_time": 1652893570.0264971,
+                "auxillary_file_paths": [
+                    "results/TreatConInput3/Treatment/Treatment-3499998.pt"
+                ]
+            },
+            {
+                "steps": 3999998,
+                "file_path": "results/TreatConInput3/Treatment/Treatment-3999998.onnx",
+                "reward": 801.0200043320656,
+                "creation_time": 1652894996.650889,
+                "auxillary_file_paths": [
+                    "results/TreatConInput3/Treatment/Treatment-3999998.pt"
+                ]
+            },
+            {
+                "steps": 4187435,
+                "file_path": "results/TreatConInput3/Treatment/Treatment-4187435.onnx",
+                "reward": null,
+                "creation_time": 1652895533.887084,
+                "auxillary_file_paths": [
+                    "results/TreatConInput3/Treatment/Treatment-4187435.pt"
+                ]
+            }
+        ],
+        "final_checkpoint": {
+            "steps": 4187435,
+            "file_path": "results/TreatConInput3/Treatment.onnx",
+            "reward": null,
+            "creation_time": 1652895533.887084,
+            "auxillary_file_paths": [
+                "results/TreatConInput3/Treatment/Treatment-4187435.pt"
+            ]
+        }
+    },
+    "metadata": {
+        "stats_format_version": "0.3.0",
+        "mlagents_version": "0.27.0",
+        "torch_version": "1.8.1"
+    }
+}
